@@ -214,6 +214,9 @@ button, input, textarea {
 
 .nav-cta {
   margin-left: var(--spacing-18);
+  display: flex;
+  gap: 12px;
+  align-items: center;
 }
 
 /* Mobile menu toggle */
