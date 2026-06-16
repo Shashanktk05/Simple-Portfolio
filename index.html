@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shashank T K — Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Shashank T K, a Full Stack Developer specializing in Java, React, Node.js, and modern web technologies.">
+    
+    <!-- Google Fonts: Inter as substitute for Acronym -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    
+    <!-- Favicon (Inline SVG) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%238052ff' d='M12 2L2 12l10 10 10-10L12 2z'/></svg>">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <a href="#home" class="logo" style="display: flex; align-items: center; gap: 8px;">
+                <i class="devicon-java-plain colored" style="font-size: 28px;"></i>
+                <span style="font-weight: 700;">Shashank</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-cta" style="display: flex; gap: 12px; align-items: center;">
+                <a href="Shashank_TK_Resume.pdf" download class="btn btn-ghost">DOWNLOAD RESUME</a>
+                <a href="#contact" class="btn btn-primary">GET IN TOUCH</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-nav-overlay">
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#contact">CONTACT</a>
+        <a href="Shashank_TK_Resume.pdf" download class="btn btn-ghost" style="margin-top: 20px;">DOWNLOAD RESUME</a>
+        <a href="#contact" class="btn btn-primary" style="margin-top: 12px;">GET IN TOUCH</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-visual full-screen">
+            <canvas id="particle-canvas"></canvas>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <p class="eyebrow fade-in">JAVA FULL STACK DEVELOPER</p>
+                <h1 class="hero-headline fade-in" style="font-size: clamp(3rem, 5vw, var(--text-hero)); line-height: 1.1; margin-bottom: 20px;">
+                    Hello, World!<br>I'm <span class="squiggly-text">Shashank</span>.
+                </h1>
+                <p class="hero-body fade-in" style="max-width: 450px; font-size: var(--text-body); color: var(--color-ash); margin-bottom: 30px; margin-top: 0;">
+                    I specialize in building robust backends, real-time applications, and seamless digital experiences with Java and modern web technologies.
+                </p>
+                <div class="hero-actions fade-in" style="margin-top: 0;">
+                    <a href="#projects" class="btn btn-primary">VIEW PROJECTS</a>
+                    <a href="#contact" class="btn btn-ghost">CONTACT ME</a>
+                </div>
+                <div class="hero-social fade-in">
+                    <a href="https://github.com/Shashanktk05" class="social-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/shashank-tk-/" class="social-link" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        LinkedIn
+                    </a>
+                    <a href="mailto:shashanktk510@gmail.com" class="social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        Email
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-code fade-in">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot" style="background: #ff5f56;"></span>
+                            <span class="dot" style="background: #ffbd2e;"></span>
+                            <span class="dot" style="background: #27c93f;"></span>
+                        </div>
+                        <span class="code-title">Developer.java</span>
+                    </div>
+                    <div class="code-body">
+<pre style="margin: 0;"><code><span style="color: #ff7b72;">public class</span> <span style="color: #d2a8ff;">Developer</span> {
+    <span style="color: #ff7b72;">private</span> <span style="color: #ff7b72;">String</span> name = <span style="color: #a5d6ff;">"Shashank T K"</span>;
+    <span style="color: #ff7b72;">private</span> <span style="color: #ff7b72;">String</span>[] skills = {<span style="color: #a5d6ff;">"Java"</span>, <span style="color: #a5d6ff;">"React"</span>, <span style="color: #a5d6ff;">"Node.js"</span>};
+
+    <span style="color: #ff7b72;">public void</span> <span style="color: #d2a8ff;">buildExperiences</span>() {
+        System.out.<span style="color: #d2a8ff;">println</span>(<span style="color: #a5d6ff;">"Turning caffeine into code."</span>);
+    }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <div class="section-inner section-centered fade-in">
+            <p class="eyebrow">WHO I AM</p>
+            <h2 class="section-title">About Me</h2>
+            <p class="about-text">
+                I am a Computer Science Engineering student with a strong foundation
+                in Object-Oriented Programming, Data Structures & Algorithms,
+                Computer Networks, and Full Stack Development.
+            </p>
+            <p class="about-text secondary">
+                I enjoy developing real-time applications and database-driven systems
+                while continuously improving my problem-solving skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+        <div class="section-inner">
+            <div class="section-centered fade-in">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2 class="section-title">Skills</h2>
+            </div>
+            
+            <div class="skills-grid fade-in">
+                <div class="skill-card">
+                    <h3 class="skill-category">Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="devicon-java-plain colored"></i> Java</span>
+                        <span class="skill-tag"><i class="devicon-cplusplus-plain colored"></i> C++</span>
+                        <span class="skill-tag"><i class="devicon-c-plain colored"></i> C</span>
+                        <span class="skill-tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <h3 class="skill-category">Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="devicon-html5-plain colored"></i> HTML5</span>
+                        <span class="skill-tag"><i class="devicon-css3-plain colored"></i> CSS3</span>
+                        <span class="skill-tag"><i class="devicon-javascript-plain colored"></i> JavaScript ES6</span>
+                        <span class="skill-tag"><i class="devicon-react-original colored"></i> React</span>
+                        <span class="skill-tag"><i class="devicon-tailwindcss-original colored"></i> Tailwind CSS</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <h3 class="skill-category">Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="devicon-nodejs-plain-wordmark colored"></i> Node.js</span>
+                        <span class="skill-tag"><i class="devicon-express-original colored"></i> Express.js</span>
+                        <span class="skill-tag"><i class="devicon-fastapi-plain colored"></i> REST APIs</span>
+                        <span class="skill-tag"><i class="devicon-java-plain colored"></i> JDBC</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <h3 class="skill-category">Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+                        <span class="skill-tag"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <h3 class="skill-category">Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="devicon-git-plain colored"></i> Git</span>
+                        <span class="skill-tag"><i class="devicon-github-original colored"></i> GitHub</span>
+                        <span class="skill-tag"><i class="devicon-vscode-plain colored"></i> VS Code</span>
+                    </div>
+                </div>
+                
+                <div class="skill-card">
+                    <h3 class="skill-category">Core Subjects</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="devicon-bash-plain colored"></i> OOP</span>
+                        <span class="skill-tag"><i class="devicon-bash-plain colored"></i> DSA</span>
+                        <span class="skill-tag"><i class="devicon-bash-plain colored"></i> Computer Networks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <div class="section-inner">
+            <div class="section-centered fade-in">
+                <p class="eyebrow">WHAT I HAVE BUILT</p>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            
+            <div class="projects-grid fade-in" style="display: flex; gap: 40px; flex-wrap: wrap; justify-content: center; width: 100%;">
+                
+                <!-- Project 1: S-code.live -->
+                <div class="card-container" style="perspective: 1000px; display: flex; align-items: center; justify-content: center;">
+                    <div class="card-body" style="transform-style: preserve-3d; position: relative; width: auto; max-width: 30rem; border-radius: 12px; padding: 24px; border: 1px solid rgba(255,255,255,0.2); background: #000; transition: transform 0.3s ease, box-shadow 0.3s;">
+                        <div class="card-item" data-tz="50" style="font-size: 1.25rem; font-weight: bold; color: white;">
+                            S-code.live
+                        </div>
+                        <p class="card-item" data-tz="60" style="color: #a3a3a3; font-size: 0.875rem; max-width: 24rem; margin-top: 8px;">
+                            Hover over this card to see the real-time collaborative coding platform. Synchronized with Socket.io and Next.js.
+                        </p>
+                        <div class="card-item" data-tz="100" style="width: 100%; margin-top: 16px;">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2560&auto=format&fit=crop" height="1000" width="1000" style="height: 240px; width: 100%; object-fit: cover; border-radius: 12px;" alt="S-code.live thumbnail" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Banking System -->
+                <div class="card-container" style="perspective: 1000px; display: flex; align-items: center; justify-content: center;">
+                    <div class="card-body" style="transform-style: preserve-3d; position: relative; width: auto; max-width: 30rem; border-radius: 12px; padding: 24px; border: 1px solid rgba(255,255,255,0.2); background: #000; transition: transform 0.3s ease, box-shadow 0.3s;">
+                        <div class="card-item" data-tz="50" style="font-size: 1.25rem; font-weight: bold; color: white;">
+                            Banking System
+                        </div>
+                        <p class="card-item" data-tz="60" style="color: #a3a3a3; font-size: 0.875rem; max-width: 24rem; margin-top: 8px;">
+                            Hover over this card to view the secure banking management system handling ACID-compliant transactions.
+                        </p>
+                        <div class="card-item" data-tz="100" style="width: 100%; margin-top: 16px;">
+                            <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?q=80&w=2560&auto=format&fit=crop" height="1000" width="1000" style="height: 240px; width: 100%; object-fit: cover; border-radius: 12px;" alt="Banking thumbnail" />
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section">
+        <div class="section-inner">
+            <div class="section-centered fade-in">
+                <p class="eyebrow">MY BACKGROUND</p>
+                <h2 class="section-title">Education</h2>
+            </div>
+            
+            <div class="timeline fade-in" style="max-width: 600px; margin: 0 auto;">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2022 - 2026</div>
+                    <h3 class="timeline-degree">B.E. Computer Science Engineering</h3>
+                    <p class="timeline-institution">Shree Devi Institute of Technology, Mangalore</p>
+                    <p class="timeline-score">CGPA: 9.21</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2019 - 2021</div>
+                    <h3 class="timeline-degree">Pre-University (PCMB)</h3>
+                    <p class="timeline-institution">MES Pre-University College, Bangalore</p>
+                    <p class="timeline-score">Score: 85.3%</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-year">2010 - 2019</div>
+                    <h3 class="timeline-degree">Secondary School Examination</h3>
+                    <p class="timeline-institution">Bhoruka English School, Bangalore</p>
+                    <p class="timeline-score">Score: 92.48%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+        <div class="section-inner fade-in">
+            <div class="section-centered">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2 class="section-title">Contact Me</h2>
+            </div>
+            
+            <div class="contact-inner">
+                <div class="contact-info">
+                    <a href="mailto:shashanktk510@gmail.com" class="social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        shashanktk510@gmail.com
+                    </a>
+                    <a href="tel:+91XXXXXXXXXX" class="social-link">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        +91 XXXXX XXXXX
+                    </a>
+                </div>
+                
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="https://github.com/Shashanktk05" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/shashank-tk-/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+            </div>
+            <p class="footer-copyright">© 2026 Shashank T K. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Squiggly Text SVG Filters -->
+    <svg width="0" height="0" style="position: absolute; width: 0; height: 0; pointer-events: none;">
+        <defs>
+            <filter id="squiggly-0">
+                <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="0"/>
+                <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="2" />
+            </filter>
+            <filter id="squiggly-1">
+                <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="1"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+            </filter>
+            <filter id="squiggly-2">
+                <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="2"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
+            </filter>
+            <filter id="squiggly-3">
+                <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="3"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+            </filter>
+            <filter id="squiggly-4">
+                <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="4"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- SCRIPTS -->
+    <script src="particles.js" type="module"></script>
+    <script src="3d-card.js"></script>
+    <script>
+        // Ensure 3D cards initialize when DOM is ready
+        document.addEventListener('DOMContentLoaded', init3DCards);
+    </script>
+    <script>
+        // Nav background on scroll
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const mobileNavOverlay = document.querySelector('.mobile-nav-overlay');
+        const mobileLinks = mobileNavOverlay.querySelectorAll('a');
+
+        function toggleMenu() {
+            menuToggle.classList.toggle('active');
+            mobileNavOverlay.classList.toggle('active');
+            document.body.style.overflow = mobileNavOverlay.classList.contains('active') ? 'hidden' : '';
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Staggered children if any
+                    const children = entry.target.querySelectorAll('.fade-in');
+                    children.forEach((child, index) => {
+                        setTimeout(() => {
+                            child.classList.add('visible');
+                        }, index * 150);
+                    });
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
